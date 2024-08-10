@@ -1,6 +1,7 @@
 Categories
 <details>
   <summary>core_concepts</summary>
+
 ![core_concepts-1](https://github.com/user-attachments/assets/0f9e96b8-df56-4054-9d17-594e5df38760)
 ![core_concepts-2](https://github.com/user-attachments/assets/d48cd562-635f-4827-9b37-347977ca1832)
 ![core_concepts-3](https://github.com/user-attachments/assets/1fc36184-f443-40ab-b197-98593b94e300)
