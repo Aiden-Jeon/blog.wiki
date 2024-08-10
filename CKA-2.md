@@ -48,8 +48,8 @@
   <summary>networking_pre</summary>
 
 ![networking-pre-1](https://github.com/user-attachments/assets/ddd3cfba-7df3-4a74-8fc7-f20e73c0ea01)
-![networking-pre-2](https://github.com/user-attachments/assets/9b9030a1-b4ba-482b-8b75-ac04ad43
-6b25)
+
+
 ![networking-pre-3](https://github.com/user-attachments/assets/b560c16e-3117-47d9-860c-3ae998a30da3)
 ![networking-pre-4](https://github.com/user-attachments/assets/f3748b8d-a78b-49c2-887e-50cb9082ff2f)
 ![networking-pre-5](https://github.com/user-attachments/assets/96b3cabd-3da7-4079-a67b-3e0205043661)
