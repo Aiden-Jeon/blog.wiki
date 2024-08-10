@@ -10,3 +10,22 @@ Categories
 ![core_concepts-6](https://github.com/user-attachments/assets/d27fe2eb-cca0-4940-9834-54c41cea9720)
 
 </details>
+
+
+<details>
+  <summary>scheduler</summary>
+
+![scheduler-0](https://github.com/user-attachments/assets/e60fda8b-46b2-431f-a798-fa4c069dbc2a)
+![scheduler-1](https://github.com/user-attachments/assets/0e15e7e2-04b8-43a0-b0a4-62374b3bbda2)
+![scheduler-2](https://github.com/user-attachments/assets/4a74da5a-209d-45f3-b9c1-83f222cdcd1b)
+![scheduler-3](https://github.com/user-attachments/assets/cd150b45-0ef1-49a0-8f50-5663163fa66f)
+![scheduler-4](https://github.com/user-attachments/assets/43b57190-9808-44c6-9fc1-b1c925337488)
+![scheduler-5](https://github.com/user-attachments/assets/b6b78f8a-f29d-4b3a-acc4-e10fa13f61a0)
+![scheduler-6](https://github.com/user-attachments/assets/5eacaf0d-0306-4522-87d9-295893b71616)
+![scheduler-7](https://github.com/user-attachments/assets/64fbe4f5-f992-451d-85b1-27e3f6c3bcad)
+![scheduler-8](https://github.com/user-attachments/assets/4c615896-ce3b-4e34-8f43-528af969f5fd)
+![scheduler-9](https://github.com/user-attachments/assets/b0f4ef73-843d-4b5f-8a4d-4ea4dfd50848)
+![scheduler-10](https://github.com/user-attachments/assets/070421c8-ddab-4ddd-a6dd-e9e30f3d0a9f)
+
+
+</details>
