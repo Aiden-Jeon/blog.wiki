@@ -29,3 +29,18 @@ Categories
 
 
 </details>
+
+<details>
+  <summary>application_lifecycle_management</summary>
+
+![05-1](https://github.com/user-attachments/assets/28e8944b-99a3-4520-8d36-176f357848e1)
+![05-2](https://github.com/user-attachments/assets/8564d101-c3af-4236-a936-1784e7d71f7b)
+![05-3](https://github.com/user-attachments/assets/b99e86cd-ef2e-4c32-a16a-efc2758275d0)
+![05-4](https://github.com/user-attachments/assets/4be94e13-c12e-40f6-9189-e183268860d3)
+![05-5](https://github.com/user-attachments/assets/7ea3c205-d162-429f-be22-3678f05624d3)
+![05-6](https://github.com/user-attachments/assets/a1c7e8f2-0982-4c4b-820d-0a4237d529b0)
+![05-7](https://github.com/user-attachments/assets/c9445888-7611-4097-8031-32bd98ec369d)
+
+
+</details>
+
