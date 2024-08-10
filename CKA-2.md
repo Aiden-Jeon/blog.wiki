@@ -27,6 +27,7 @@
 
 <details>
   <summary>storage</summary>
+
 ![storage-1](https://github.com/user-attachments/assets/6b2603b0-4e4d-498f-8024-1104b47ce792)
 ![storage-2](https://github.com/user-attachments/assets/3b09f626-93f3-4eb7-bf02-58869d1b353a)
 ![storage-3](https://github.com/user-attachments/assets/e04100fc-af22-497e-b717-14e6e893c61d)
